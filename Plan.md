@@ -32,7 +32,7 @@
 
 ## 2. API 정의
 
-### 👥 auth && user
+### 😊 auth && user
 - **POST** /auth/signUpProc 회원 가입
 - **POST** /auth/signInProc 로그인 요청
 - **POST** /auth/refreshToken 토큰 재발급 요청
