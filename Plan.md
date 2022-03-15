@@ -33,25 +33,25 @@
 ## 2. API 정의
 
 ### 😊 auth && user
-- **POST** /auth/signUpProc 회원 가입
-- **POST** /auth/signInProc 로그인 요청
-- **POST** /auth/refreshToken 토큰 재발급 요청
-- **GET** /user/myPage 마이페이지 조회
-- **GET** /user/profile/update 회원 정보 수정 페이지 조회 
-- **PUT** /user/profile/update 회원 정보 수정
+- **POST** /auth/signUpProc **회원 가입**
+- **POST** /auth/signInProc **로그인 요청**
+- **POST** /auth/refreshToken **토큰 재발급 요청**
+- **GET** /user/myPage **마이페이지 조회**
+- **GET** /user/profile/update **회원 정보 수정 페이지 조회** 
+- **PUT** /user/profile/update **회원 정보 수정**
 
 ### 🛒 main && cart
-- **GET** / 홈 상품 리스트 조회
-- **POST** /cart 장바구니 담기
-- **GET** /cart 장바구니 조회
-- **PUT** /cart/product/plus/${productSeq} 장바구니 상품 수량 추가
-- **PUT** /cart/product/minus/${productSeq} 장바구니 상품 수량 차감
-- **DELETE** /cart/delete/${cartSeq} 장바구니 개별 상품 삭제
-- **DELETE** /cart/deleteAll 장바구니 전체 삭제
+- **GET** / **홈 화면(상품 리스트 조회)**
+- **POST** /cart **장바구니 담기**
+- **GET** /cart **장바구니 조회**
+- **PUT** /cart/product/plus/${productSeq} **장바구니 상품 수량 추가**
+- **PUT** /cart/product/minus/${productSeq} **장바구니 상품 수량 차감**
+- **DELETE** /cart/delete/${cartSeq} **장바구니 개별 상품 삭제**
+- **DELETE** /cart/deleteAll **장바구니 전체 삭제**
 
 ### 🧾 order
-- **GET** /order 주문 페이지 조회
-- **POST** /order/pay 결제(주문 처리)
+- **GET** /order **주문 페이지 조회**
+- **POST** /order/pay **결제(주문 처리)**
 
 <br/>
 
